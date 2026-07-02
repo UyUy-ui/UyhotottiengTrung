@@ -1,0 +1,139 @@
+[
+  {
+    "id": 1,
+    "name": "Con người và cơ thể",
+    "icon": "👤",
+    "radicalIds": [
+      9,
+      10,
+      38,
+      39,
+      61,
+      64,
+      157
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Nhà cửa và không gian",
+    "icon": "🏠",
+    "radicalIds": [
+      40,
+      169,
+      63,
+      53,
+      27
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Thiên nhiên và thời tiết",
+    "icon": "🌿",
+    "radicalIds": [
+      72,
+      74,
+      46,
+      85,
+      86,
+      75,
+      173
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Động vật",
+    "icon": "🐄",
+    "radicalIds": [
+      93,
+      94,
+      187,
+      196,
+      195
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Nông nghiệp và thực vật",
+    "icon": "🌾",
+    "radicalIds": [
+      115,
+      119,
+      118,
+      140,
+      151
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Vật liệu và tài sản",
+    "icon": "💰",
+    "radicalIds": [
+      167,
+      96,
+      154,
+      112
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Di chuyển và đường sá",
+    "icon": "🚶",
+    "radicalIds": [
+      162,
+      60,
+      159,
+      144
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Sinh hoạt và trang phục",
+    "icon": "👕",
+    "radicalIds": [
+      145,
+      184,
+      108
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Sức khỏe và cơ thể",
+    "icon": "❤️",
+    "radicalIds": [
+      188,
+      130,
+      143,
+      128,
+      109,
+      30
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Các bộ thủ dễ nhầm lẫn",
+    "icon": "🔄",
+    "radicalIds": [
+      11,
+      32,
+      33,
+      31,
+      18,
+      73,
+      163,
+      170
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Các bộ thủ còn lại",
+    "icon": "📚",
+    "radicalIds": [
+      135,
+      50,
+      122,
+      97,
+      142,
+      137
+    ]
+  }
+]
